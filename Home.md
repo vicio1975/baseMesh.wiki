@@ -1,0 +1,3 @@
+Welcome to the baseMesh wiki!
+In order to use the code you have to put the file *.py inside the folder of your OpenFOAM case.
+...
